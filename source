@@ -32,7 +32,7 @@ end
 local Window = Rayfield:CreateWindow({
 	Name = "번화가돌기 GUI",
 	LoadingTitle = "로딩 중...",
-	LoadingSubtitle = "by 서쫀쿠",
+	LoadingSubtitle = "by gyeongjuping",
 	Theme = "Default",
 	ConfigurationSaving = {
 		Enabled = true,
